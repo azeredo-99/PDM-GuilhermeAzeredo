@@ -1,0 +1,9 @@
+# Local Firebase config (contains project-specific keys — provide your own)
+google-services.json
+
+# Build outputs
+*/build/
+*/.gradle/
+*/local.properties
+*/.idea/
+*/app/release/
